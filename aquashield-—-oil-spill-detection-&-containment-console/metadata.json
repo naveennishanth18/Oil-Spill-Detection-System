@@ -1,0 +1,6 @@
+{
+  "name": "AquaShield — Oil Spill Detection & Containment Console",
+  "description": "Interactive marine oil-spill containment simulation, ESP32 hardware pinout explorer, BOM calculator, and verified Arduino firmware generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
